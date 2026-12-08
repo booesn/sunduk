@@ -1,6 +1,7 @@
 [build]
   publish = "public"
-  command = "echo 'static site, nothing to build'"
+  command = "mkdir -p public lib netlify/functions && for f in index.html app.js engine.js; do if [ -f \"$f\" ]; then cp \"$f\" public/; fi; done; if [ -f rooms.mjs ]; then cp rooms.mjs lib/; fi; if [ -f api.mjs ]; then cp api.mjs netlify/functions/; fi; echo layout ready"
 
 [functions]
+  directory = "netlify/functions"
   node_bundler = "esbuild"
