@@ -1,0 +1,14 @@
+{
+  "name": "sunduk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Сундук: онлайн карточная игра для 2–6 игроков",
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "test": "node dev/sim.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}
